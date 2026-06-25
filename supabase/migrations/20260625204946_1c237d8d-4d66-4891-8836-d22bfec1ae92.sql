@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.protect_master_admin() FROM PUBLIC, anon, authenticated;
